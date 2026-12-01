@@ -1,0 +1,15 @@
+annotations:
+  application.giantswarm.io/appType: bundle
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/in-cluster-app: 'true'
+  application.giantswarm.io/managed: 'true'
+  application.giantswarm.io/team: shield
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/security-bundle/issues\n"
+chartApiVersion: v2
+chartFile: security-bundle-2.6.0.tgz
+dateCreated: '2026-12-01T21:18:27.978870Z'
+digest: 8aee4d9f8c7bcad869ebefe2212481a4071b9eb7e7489f5583d2287064f89165
+home: https://github.com/giantswarm/security-bundle
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
