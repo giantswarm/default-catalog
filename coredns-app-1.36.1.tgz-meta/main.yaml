@@ -1,0 +1,13 @@
+annotations:
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/managed: 'true'
+  application.giantswarm.io/team: cabbage
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/coredns-app/issues\n"
+chartApiVersion: v2
+chartFile: coredns-app-1.36.1.tgz
+dateCreated: '2026-12-02T13:51:04.816154Z'
+digest: 5244b3b10ff55fac796458cc42d20626baf780e9971e0c8ee9349369c5f9acb0
+home: https://github.com/giantswarm/coredns-app
+icon: https://s.giantswarm.io/app-icons/coredns/1/light.svg
