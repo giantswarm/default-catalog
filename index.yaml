@@ -38322,9 +38322,9 @@ entries:
       io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/prometheus-blackbox-exporter-app/refs/tags/v0.12.0/helm/prometheus-blackbox-exporter/values.schema.json
     apiVersion: v2
     appVersion: 0.12.0
-    created: "2026-12-03T09:56:49.532353535Z"
+    created: "2026-12-03T09:57:05.135700947Z"
     description: Prometheus Blackbox Exporter
-    digest: 598a5a11444fcc846ff54a8682ed0a0b55d07a0c73cedf6b9502170f54e32e62
+    digest: d75ca025b383ca79b96ad0c7884d9bda2fbf236e88c997c7f61e749a3a584924
     home: https://github.com/giantswarm/prometheus-blackbox-exporter-app
     icon: https://s.giantswarm.io/app-icons/prometheus/1/light.svg
     keywords:
@@ -47446,4 +47446,4 @@ entries:
     urls:
     - https://giantswarm.github.io/default-catalog/workload-identity-operator-gcp-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-03T09:56:49.528618104Z"
+generated: "2026-12-03T09:57:05.132650102Z"
