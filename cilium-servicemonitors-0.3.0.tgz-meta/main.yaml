@@ -1,0 +1,15 @@
+annotations:
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/managed: 'true'
+  application.giantswarm.io/restrictions/clusterSingleton: 'true'
+  application.giantswarm.io/restrictions/fixedNamespace: kube-system
+  application.giantswarm.io/team: cabbage
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/cilium-servicemonitors-app/issues\n"
+chartApiVersion: v2
+chartFile: cilium-servicemonitors-0.3.0.tgz
+dateCreated: '2026-12-10T08:35:52.672197Z'
+digest: 271ed5d3f7fc39056c634119ae2a367ab4c9dbfec758cfde7ae0b2d1eee9f9ff
+home: https://github.com/giantswarm/cilium-servicemonitors-app
+icon: https://s.giantswarm.io/app-icons/cilium/1/dark.svg
