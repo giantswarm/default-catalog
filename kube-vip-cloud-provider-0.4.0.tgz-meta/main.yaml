@@ -1,0 +1,11 @@
+annotations:
+  application.giantswarm.io/team: rocket
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/kube-vip-cloud-provider-app/issues\n"
+chartApiVersion: v2
+chartFile: kube-vip-cloud-provider-0.4.0.tgz
+dateCreated: '2026-12-10T20:20:07.774836Z'
+digest: 19c6a9debae87646f6bc0f1f3de3520f29e3247af394aae6028ece072a9d8b92
+home: https://github.com/giantswarm/kube-vip-cloud-provider-app
+icon: https://s.giantswarm.io/app-icons/kube-vip/1/light.png

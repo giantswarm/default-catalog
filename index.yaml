@@ -30453,6 +30453,29 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/kube-vip-cloud-provider-app/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/kube-vip-cloud-provider-0.4.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kube-vip-cloud-provider-app/refs/tags/v0.4.0/README.md
+      io.giantswarm.application.team: rocket
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/kube-vip-cloud-provider-app/refs/tags/v0.4.0/helm/kube-vip-cloud-provider/values.schema.json
+    apiVersion: v2
+    appVersion: v0.0.10
+    created: "2026-12-10T20:20:10.616915735Z"
+    description: A Helm chart for kube-vip cloud provider
+    digest: 19c6a9debae87646f6bc0f1f3de3520f29e3247af394aae6028ece072a9d8b92
+    home: https://github.com/giantswarm/kube-vip-cloud-provider-app
+    icon: https://s.giantswarm.io/app-icons/kube-vip/1/light.png
+    maintainers:
+    - name: kube-vip
+    name: kube-vip-cloud-provider
+    type: application
+    urls:
+    - https://giantswarm.github.io/default-catalog/kube-vip-cloud-provider-0.4.0.tgz
+    version: 0.4.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/kube-vip-cloud-provider-app/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/kube-vip-cloud-provider-0.3.2.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kube-vip-cloud-provider-app/refs/tags/v0.3.2/README.md
       io.giantswarm.application.team: rocket
@@ -47662,4 +47685,4 @@ entries:
     urls:
     - https://giantswarm.github.io/default-catalog/workload-identity-operator-gcp-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-10T18:47:33.247639577Z"
+generated: "2026-12-10T20:20:10.616203272Z"
