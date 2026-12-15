@@ -32323,6 +32323,26 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/metrics-server-app/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/metrics-server-app-2.8.2.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/metrics-server-app/refs/tags/v2.8.2/README.md
+      io.giantswarm.application.team: atlas
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/metrics-server-app/refs/tags/v2.8.2/helm/metrics-server-app/values.schema.json
+    apiVersion: v2
+    appVersion: v0.8.1
+    created: "2026-12-15T10:18:19.907344934Z"
+    description: Metrics Server is a cluster-wide aggregator of resource usage data.
+    digest: 7d0bd3379d60c93e33a34cabd4328ce4906cbb8901c1b9bbd734ae7ef65bfa8d
+    home: https://github.com/giantswarm/metrics-server-app
+    icon: https://s.giantswarm.io/app-icons/k8s-initiator/1/dark.svg
+    name: metrics-server-app
+    urls:
+    - https://giantswarm.github.io/default-catalog/metrics-server-app-2.8.2.tgz
+    version: 2.8.2
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/metrics-server-app/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/metrics-server-app-2.8.1.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/metrics-server-app/refs/tags/v2.8.1/README.md
       io.giantswarm.application.team: atlas
@@ -47685,4 +47705,4 @@ entries:
     urls:
     - https://giantswarm.github.io/default-catalog/workload-identity-operator-gcp-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-10T20:20:10.616203272Z"
+generated: "2026-12-15T10:18:19.906514804Z"
