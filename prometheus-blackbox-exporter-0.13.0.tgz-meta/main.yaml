@@ -6,8 +6,8 @@ annotations:
     - name: Upstream project\n  url: https://github.com/prometheus/blackbox_exporter\n"
 chartApiVersion: v2
 chartFile: prometheus-blackbox-exporter-0.13.0.tgz
-dateCreated: '2026-12-17T11:08:48.823383Z'
-digest: d5cf668ffe217694422dcf93331f6258b56b51f807552647af7a328c3f973f85
+dateCreated: '2026-12-17T11:08:53.729583Z'
+digest: 109ddf2f990fc9b4ee528e12d86f03b2ac87ea62b9d25482027f5d1e7b6a4f44
 home: https://github.com/giantswarm/prometheus-blackbox-exporter-app
 icon: https://s.giantswarm.io/app-icons/prometheus/1/light.svg
 restrictions:
