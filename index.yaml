@@ -4333,6 +4333,32 @@ entries:
     version: 0.3.0
   azure-aks-extras:
   - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/azure-aks-extras/issues
+        - name: Upstream project
+          url: https://github.com/some-org/some-repo
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/azure-aks-extras-0.2.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/azure-aks-extras/refs/tags/v0.2.0/README.md
+      io.giantswarm.application.team: TEAM-NAME
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/azure-aks-extras/refs/tags/v0.2.0/helm/azure-aks-extras/values.schema.json
+    apiVersion: v2
+    appVersion: 0.2.0
+    created: "2026-12-18T09:41:03.775548584Z"
+    description: Please add description
+    digest: 0c49c595e64099b13f4245c5b30ff8133c54963297479a89e1e68515c65a40fa
+    home: https://github.com/giantswarm/azure-aks-extras
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: azure-aks-extras
+    sources:
+    - https://github.com/some-org/some-repo
+    urls:
+    - https://giantswarm.github.io/default-catalog/azure-aks-extras-0.2.0.tgz
+    version: 0.2.0
+  - annotations:
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/azure-aks-extras-0.1.0.tgz-meta/main.yaml
@@ -47966,4 +47992,4 @@ entries:
     urls:
     - https://giantswarm.github.io/default-catalog/workload-identity-operator-gcp-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-17T17:16:16.207265695Z"
+generated: "2026-12-18T09:41:03.77460432Z"
