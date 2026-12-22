@@ -37839,6 +37839,27 @@ entries:
           url: https://github.com/giantswarm/policy-api/issues
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/policy-api-crds-0.1.22.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/policy-api/refs/tags/v0.1.22/README.md
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/policy-api/refs/tags/v0.1.22/helm/policy-api-crds/values.schema.json
+    apiVersion: v2
+    created: "2026-12-22T13:35:14.335359218Z"
+    description: This app contains the Policy API CRDs.
+    digest: eb0d77d12e79991fab8f3f5dbaa68cb6b9befa509db3551c28526e6d0d094c7e
+    home: https://github.com/giantswarm/policy-api
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: policy-api-crds
+    urls:
+    - https://giantswarm.github.io/default-catalog/policy-api-crds-0.1.22.tgz
+    version: 0.1.22
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/policy-api/issues
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/policy-api-crds-0.1.21.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/policy-api/refs/tags/v0.1.21/README.md
       io.giantswarm.application.team: shield
@@ -48076,4 +48097,4 @@ entries:
     urls:
     - https://giantswarm.github.io/default-catalog/workload-identity-operator-gcp-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-21T16:42:55.479639842Z"
+generated: "2026-12-22T13:35:14.334736094Z"
