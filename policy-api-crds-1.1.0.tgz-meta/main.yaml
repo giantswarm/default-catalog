@@ -1,0 +1,13 @@
+annotations:
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/managed: 'true'
+  application.giantswarm.io/team: shield
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/policy-api/issues\n"
+chartApiVersion: v2
+chartFile: policy-api-crds-1.1.0.tgz
+dateCreated: '2026-12-23T15:37:41.615387Z'
+digest: d994b7701e3422f638654b7d6d69455b0114f72b19af2f7b55a6155e4beb1af5
+home: https://github.com/giantswarm/policy-api
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
