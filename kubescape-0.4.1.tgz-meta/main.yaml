@@ -1,0 +1,14 @@
+annotations:
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/managed: 'true'
+  application.giantswarm.io/team: shield
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/kubescape-app/issues\n\
+    - name: Upstream project\n  url: https://github.com/kubescape/helm-charts\n"
+chartApiVersion: v2
+chartFile: kubescape-0.4.1.tgz
+dateCreated: '2026-12-23T14:46:10.453557Z'
+digest: d1e829b2845d626970971a21337ba0c273fb3fae6b9081c6c864d22fc94d3c6e
+home: https://github.com/giantswarm/kubescape-app
+icon: https://s.giantswarm.io/app-icons/kubescape/1/color.svg
