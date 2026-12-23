@@ -24173,6 +24173,29 @@ entries:
           url: https://github.com/giantswarm/exception-recommender/issues
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/exception-recommender-1.0.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/exception-recommender/refs/tags/v1.0.0/README.md
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/exception-recommender/refs/tags/v1.0.0/helm/exception-recommender/values.schema.json
+    apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-23T15:55:25.392680298Z"
+    description: A Helm chart for exception-recommender, which bridges legacy Kyverno
+      PolicyExceptions to Giant Swarm PolicyExceptions during the CEL migration.
+    digest: 94ac2bea496c4d9a9cfac1952de9391d6473b065cf540b58bccba818d3381ca4
+    home: https://github.com/giantswarm/exception-recommender
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: exception-recommender
+    urls:
+    - https://giantswarm.github.io/default-catalog/exception-recommender-1.0.0.tgz
+    version: 1.0.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/exception-recommender/issues
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/default-catalog/exception-recommender-0.3.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/exception-recommender/refs/tags/v0.3.0/README.md
       io.giantswarm.application.team: shield
@@ -48238,4 +48261,4 @@ entries:
     urls:
     - https://giantswarm.github.io/default-catalog/workload-identity-operator-gcp-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-23T15:37:42.861456232Z"
+generated: "2026-12-23T15:55:25.391203859Z"
